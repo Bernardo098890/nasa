@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA - Retrato do seu Nascimento</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="container">
+        <header>
+            <h1>Astronomia no Seu Aniversário</h1>
+            <p>Descubra o que a NASA capturou no céu no dia em que você nasceu.</p>
+        </header>
+
+        <section class="input-section">
+            <div class="input-group">
+                <label for="birth-date">Insira sua data de nascimento:</label>
+                <input type="date" id="birth-date" max="">
+                <button id="search-btn">Explorar o Cosmos</button>
+            </div>
+        </section>
+
+        <section id="result-section" class="result-section hidden">
+            <div class="card">
+                <div class="image-container">
+                    <img id="apod-image" src="" alt="Imagem da NASA">
+                    <div id="loading" class="loader hidden"></div>
+                </div>
+                <div class="info-container">
+                    <h2 id="apod-title"></h2>
+                    <p id="apod-date" class="date-text"></p>
+                    <p id="apod-explanation"></p>
+                </div>
+            </div>
+        </section>
+
+        <div id="error-msg" class="error-message hidden"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
